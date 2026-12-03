@@ -31,7 +31,7 @@
   "author": "",
   "dependencies": {
     "globby": "^14.1.0",
-    "yaml": "^2.8.1",
+    "yaml": "^2.8.3",
     "zod": "^4.1.12"
   },
   "devDependencies": {
@@ -40,6 +40,6 @@
     "@types/yaml": "^1.9.7",
     "tsx": "^4.20.6",
     "typescript": "^5.9.2",
-    "vitest": "^3.2.4"
+    "vitest": "^3.2.6"
   }
 }
